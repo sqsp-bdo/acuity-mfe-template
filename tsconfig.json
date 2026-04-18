@@ -1,0 +1,14 @@
+{
+  "extends": "@sqs/febs-ts-config",
+  "include": ["src"],
+  "exclude": [
+    "**/*.test.ts",
+    "**/*.test.tsx"
+  ],
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "types": ["node", "jest", "@testing-library/jest-dom"],
+    "module": "esNext",
+    "moduleResolution": "bundler"
+  }
+}
